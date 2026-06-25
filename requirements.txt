@@ -1,0 +1,20 @@
+# Kafka client maintained by Confluent (wraps the high-performance librdkafka C lib)
+confluent-kafka==2.5.3
+
+# REST layer + ASGI server
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# Request/response models and settings
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# --- S3 sink ---
+# AWS SDK for Python — talks to MinIO locally and to real AWS S3 in the cloud
+boto3==1.35.36
+# Columnar Parquet writer (the data-lake-native format Spark/Hadoop read directly)
+pyarrow==17.0.0
+
+# --- test only ---
+pytest==8.3.3
+httpx==0.27.2
